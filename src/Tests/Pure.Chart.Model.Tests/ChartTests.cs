@@ -22,6 +22,7 @@ public sealed record ChartTests
                     new RandomString(),
                     new RandomString(),
                     new RandomString(),
+                    new RandomString(),
                     new RandomString()
                 ),
             ]
@@ -43,6 +44,7 @@ public sealed record ChartTests
             new Axis(new RandomString()),
             [
                 new ChartSeries(
+                    new RandomString(),
                     new RandomString(),
                     new RandomString(),
                     new RandomString(),
@@ -70,6 +72,7 @@ public sealed record ChartTests
                     new RandomString(),
                     new RandomString(),
                     new RandomString(),
+                    new RandomString(),
                     new RandomString()
                 ),
             ]
@@ -91,6 +94,7 @@ public sealed record ChartTests
             new Axis(new RandomString()),
             [
                 new ChartSeries(
+                    new RandomString(),
                     new RandomString(),
                     new RandomString(),
                     new RandomString(),
@@ -118,6 +122,7 @@ public sealed record ChartTests
                     new RandomString(),
                     new RandomString(),
                     new RandomString(),
+                    new RandomString(),
                     new RandomString()
                 ),
             ]
@@ -132,6 +137,7 @@ public sealed record ChartTests
         IEnumerable<IChartSeries> series =
         [
             new ChartSeries(
+                new RandomString(),
                 new RandomString(),
                 new RandomString(),
                 new RandomString(),

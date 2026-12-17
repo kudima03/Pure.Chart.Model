@@ -17,7 +17,7 @@ Concrete implementations of the chart domain model for the **Pure** ecosystem â€
 |------|-----------|-------------|
 | `Chart` | `IChart` | Root chart record â€” holds title, description, type, two axes, and a series collection |
 | `Axis` | `IAxis` | Single axis with a legend label |
-| `ChartSeries` | `IChartSeries` | A data series with a legend, source column names for each axis, and a line type |
+| `ChartSeries` | `IChartSeries` | A data series with a legend, source column names for each axis, a line type, and a color (hex string `#RRGGBB`) |
 | `ChartType` | `IChartType` | Named chart type with an arbitrary name |
 | `LineChartType` | `IChartType` | Predefined `line` chart type |
 | `BarChartType` | `IChartType` | Predefined `bar` chart type |
@@ -92,6 +92,7 @@ IString yLegend     = new MyString("Revenue");
 IString seriesName  = new MyString("EMEA");
 IString xSource     = new MyString("month_col");
 IString ySource     = new MyString("revenue_col");
+IString color       = new MyString("#1F77B4");
 
 var chart = new Chart(
     title,
@@ -99,6 +100,6 @@ var chart = new Chart(
     new BarChartType(),
     new Axis(xLegend),
     new Axis(yLegend),
-    [new ChartSeries(seriesName, xSource, ySource, new DashedLineType())]
+    [new ChartSeries(seriesName, xSource, ySource, new DashedLineType(), color)]
 );
 ```

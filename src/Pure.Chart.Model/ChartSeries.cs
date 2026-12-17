@@ -9,13 +9,15 @@ public sealed record ChartSeries : IChartSeries
         IString legend,
         IString xAxisSource,
         IString yAxisSource,
-        IString lineType
+        IString lineType,
+        IString color
     )
     {
         Legend = legend;
         XAxisSource = xAxisSource;
         YAxisSource = yAxisSource;
         LineType = lineType;
+        Color = color;
     }
 
     public IString Legend { get; }
@@ -25,4 +27,6 @@ public sealed record ChartSeries : IChartSeries
     public IString YAxisSource { get; }
 
     public IString LineType { get; }
+
+    public IString Color { get; }
 }

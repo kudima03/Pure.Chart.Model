@@ -15,6 +15,7 @@ public sealed record ChartSeriesTests
             legend,
             new RandomString(),
             new RandomString(),
+            new RandomString(),
             new RandomString()
         );
 
@@ -29,6 +30,7 @@ public sealed record ChartSeriesTests
         IChartSeries series = new ChartSeries(
             new RandomString(),
             xAxisSource,
+            new RandomString(),
             new RandomString(),
             new RandomString()
         );
@@ -45,6 +47,7 @@ public sealed record ChartSeriesTests
             new RandomString(),
             new RandomString(),
             yAxisSource,
+            new RandomString(),
             new RandomString()
         );
 
@@ -60,9 +63,26 @@ public sealed record ChartSeriesTests
             new RandomString(),
             new RandomString(),
             new RandomString(),
-            lineType
+            lineType,
+            new RandomString()
         );
 
         Assert.Equal(lineType.TextValue, series.LineType.TextValue);
+    }
+
+    [Fact]
+    public void InitializeColorCorrectly()
+    {
+        IString color = new RandomString();
+
+        IChartSeries series = new ChartSeries(
+            new RandomString(),
+            new RandomString(),
+            new RandomString(),
+            new RandomString(),
+            color
+        );
+
+        Assert.Equal(color.TextValue, series.Color.TextValue);
     }
 }

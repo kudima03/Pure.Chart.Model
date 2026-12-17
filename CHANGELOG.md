@@ -6,6 +6,22 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ---
 
+## [0.1.0-preview.3.0.0] — 2026-12-17
+
+### Added
+
+- **`ChartSeries.Color`** — `IString` color of the series as a hex
+  string `#RRGGBB`, implementing the new `IChartSeries.Color` member.
+  No validation or default at this layer.
+
+### Changed
+
+- **`ChartSeries`** constructor takes a fifth `IString color`
+  parameter after `lineType` (breaking: the four-parameter
+  constructor is removed).
+- `Pure.Chart.Model.Abstractions` dependency bumped to
+  `0.1.0-preview.3.0.0`.
+
 ## [0.1.0-preview.2.2.0] — 2026-11-11
 
 ### Added

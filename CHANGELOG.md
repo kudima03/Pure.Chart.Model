@@ -6,6 +6,17 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ---
 
+## [Unreleased]
+
+### Changed
+
+- **Breaking:** `Pure.Primitives` dependency bumped to `4.0.0`, where
+  `Equals` throws `NotSupportedException` on every primitive. The
+  generated `Equals` of `Chart`, `Axis`, `ChartSeries` and all chart
+  types therefore throws too when it compares such values, for example
+  in `new BarChartType() == new BarChartType()`, which returned `false`
+  before.
+
 ## [0.1.0-preview.3.0.0] — 2026-12-17
 
 ### Added

@@ -6,6 +6,23 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ---
 
+## [Unreleased]
+
+### Changed
+
+- **Breaking:** `Equals` now throws `NotSupportedException` on
+  `SolidLineType`, `DashedLineType` and `DottedLineType`, as
+  `GetHashCode` and `ToString` already did. This also affects `==` and
+  `!=` between two different instances of the same concrete type, and
+  `x == null` on a non-null variable of a concrete type. Compare
+  `TextValue` instead, and use `x is null`.
+- **Breaking:** `Pure.Primitives` dependency bumped to `4.0.0`, where
+  `Equals` throws `NotSupportedException` on every primitive. The
+  generated `Equals` of `Chart`, `Axis`, `ChartSeries` and all chart
+  types therefore throws too when it compares such values, for example
+  in `new BarChartType() == new BarChartType()`, which returned `false`
+  before.
+
 ## [0.1.0-preview.3.0.0] — 2026-12-17
 
 ### Added

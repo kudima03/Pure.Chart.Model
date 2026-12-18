@@ -14,6 +14,11 @@ public sealed record SolidLineType : IString
         return TextValue.Select(symbol => new Char(symbol)).GetEnumerator();
     }
 
+    public bool Equals(SolidLineType? other)
+    {
+        throw new NotSupportedException();
+    }
+
     public override int GetHashCode()
     {
         throw new NotSupportedException();

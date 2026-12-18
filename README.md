@@ -56,13 +56,14 @@ The predefined line types are parameterless `IString` records with a fixed lower
 
 - **Immutable** — all properties are init-only; values are set once in the constructor and never changed.
 - **Composable** — `Chart` aggregates `IAxis`, `IChartType`, and `IEnumerable<IChartSeries>`, all of which are abstractions, so any implementation can be substituted.
+- **No record equality** — `Equals`, `GetHashCode` and `ToString` of the predefined line types throw `NotSupportedException`. The other records keep the generated members, which throw when a nested value does, as every `Pure.Primitives` type does. Compare the underlying values instead, such as `TextValue`.
 - **AOT-compatible** — sealed records with no reflection or dynamic dispatch; the package is fully compatible with Native AOT.
 
 ## Dependencies
 
 - [`Pure.Chart.Model.Abstractions`](https://github.com/kudima03/Pure.Chart.Model.Abstractions/tree/0.1.0-preview.3.0.0) — interfaces `IChart`, `IAxis`, `IChartSeries`, and `IChartType` that this package implements
-- [`Pure.Primitives.Abstractions`](https://github.com/kudima03/Pure.Primitives.Abstractions/tree/4.3.0) — base primitive interfaces; `IString` is used for all string-valued properties
-- [`Pure.Primitives`](https://github.com/kudima03/Pure.Primitives/tree/3.7.0) — `String` and `Char`, used for the fixed names of the predefined chart types and line types
+- [`Pure.Primitives.Abstractions`](https://github.com/kudima03/Pure.Primitives.Abstractions/tree/4.4.0) — base primitive interfaces; `IString` is used for all string-valued properties
+- [`Pure.Primitives`](https://github.com/kudima03/Pure.Primitives/tree/4.0.0) — `String` and `Char`, used for the fixed names of the predefined chart types and line types
 
 ## Target Frameworks
 

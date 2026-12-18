@@ -16,7 +16,7 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
   `!=` between two different instances of the same concrete type, and
   `x == null` on a non-null variable of a concrete type. Compare
   `TextValue` instead, and use `x is null`.
-- **Breaking:** `Pure.Primitives` dependency bumped to `4.0.0`, where
+- **Breaking:** `Pure.Primitives` dependency bumped to `4.1.0`, where
   `Equals` throws `NotSupportedException` on every primitive. The
   generated `Equals` of `Chart`, `Axis`, `ChartSeries` and all chart
   types therefore throws too when it compares such values, for example

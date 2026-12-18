@@ -63,7 +63,7 @@ The predefined line types are parameterless `IString` records with a fixed lower
 
 - [`Pure.Chart.Model.Abstractions`](https://github.com/kudima03/Pure.Chart.Model.Abstractions/tree/0.1.0-preview.3.0.0) — interfaces `IChart`, `IAxis`, `IChartSeries`, and `IChartType` that this package implements
 - [`Pure.Primitives.Abstractions`](https://github.com/kudima03/Pure.Primitives.Abstractions/tree/4.4.0) — base primitive interfaces; `IString` is used for all string-valued properties
-- [`Pure.Primitives`](https://github.com/kudima03/Pure.Primitives/tree/4.0.0) — `String` and `Char`, used for the fixed names of the predefined chart types and line types
+- [`Pure.Primitives`](https://github.com/kudima03/Pure.Primitives/tree/4.1.0) — `String` and `Char`, used for the fixed names of the predefined chart types and line types
 
 ## Target Frameworks
 

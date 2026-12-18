@@ -38,6 +38,22 @@ public sealed record DashedLineTypeTests
     }
 
     [Fact]
+    public void ThrowExceptionOnEquals()
+    {
+        _ = Assert.Throws<NotSupportedException>(() =>
+            new DashedLineType().Equals(new DashedLineType())
+        );
+    }
+
+    [Fact]
+    public void ThrowExceptionOnEqualsWithAnotherType()
+    {
+        _ = Assert.Throws<NotSupportedException>(() =>
+            new DashedLineType().Equals(new object())
+        );
+    }
+
+    [Fact]
     public void ThrowExceptionOnGetHashCode()
     {
         _ = Assert.Throws<NotSupportedException>(() =>

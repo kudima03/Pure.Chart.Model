@@ -56,6 +56,7 @@ The predefined line types are parameterless `IString` records with a fixed lower
 
 - **Immutable** — all properties are init-only; values are set once in the constructor and never changed.
 - **Composable** — `Chart` aggregates `IAxis`, `IChartType`, and `IEnumerable<IChartSeries>`, all of which are abstractions, so any implementation can be substituted.
+- **No record equality** — `Equals`, `GetHashCode` and `ToString` of the predefined line types throw `NotSupportedException`. The other records keep the generated members, which throw when a nested value does, as every `Pure.Primitives` type does. Compare the underlying values instead, such as `TextValue`.
 - **AOT-compatible** — sealed records with no reflection or dynamic dispatch; the package is fully compatible with Native AOT.
 
 ## Dependencies

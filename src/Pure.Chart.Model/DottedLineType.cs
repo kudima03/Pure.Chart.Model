@@ -14,6 +14,11 @@ public sealed record DottedLineType : IString
         return TextValue.Select(symbol => new Char(symbol)).GetEnumerator();
     }
 
+    public bool Equals(DottedLineType? other)
+    {
+        throw new NotSupportedException();
+    }
+
     public override int GetHashCode()
     {
         throw new NotSupportedException();

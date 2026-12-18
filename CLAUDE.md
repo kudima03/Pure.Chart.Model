@@ -28,7 +28,7 @@ This is a **concrete implementation NuGet library** — sealed records implement
 - `ChartSeries` — data series with `IString` legend, `XAxisSource`, `YAxisSource`, `LineType`, and `Color` (hex string `#RRGGBB`; not validated)
 - `ChartType` — named chart type with an arbitrary `IString` name
 - `LineChartType`, `BarChartType`, `AreaChartType`, `ScatterChartType`, `StepChartType` — predefined, parameterless chart types with fixed lowercase names (`line`, `bar`, `area`, `scatter`, `step`)
-- `SolidLineType`, `DashedLineType`, `DottedLineType` — predefined, parameterless `IString` line types for `ChartSeries.LineType` with fixed lowercase values (`solid`, `dashed`, `dotted`); like the `Pure.Primitives` constant strings, they throw `NotSupportedException` from `GetHashCode` and `ToString`
+- `SolidLineType`, `DashedLineType`, `DottedLineType` — predefined, parameterless `IString` line types for `ChartSeries.LineType` with fixed lowercase values (`solid`, `dashed`, `dotted`); like the `Pure.Primitives` constant strings, they throw `NotSupportedException` from `Equals`, `GetHashCode` and `ToString`
 
 **Dependency chain:**
 
